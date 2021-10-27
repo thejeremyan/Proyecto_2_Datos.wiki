@@ -1,2 +1,4 @@
 The main data structure used in this project was the binary expression tree. This structure looks like it is shown next:
-![Binary Expression Tree](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmiguelangelperezautomatas.blogspot.com%2F2019%2F09%2Farboles-de-expresiones.html&psig=AOvVaw0B86HfS_V7xu3wKeFNrQRF&ust=1635436475110000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCh-uP56vMCFQAAAAAdAAAAABAJ)
+![Binary Expression Tree](https://users.dcc.uchile.cl/~bebustos/apuntes/cc30a/Estructuras/arbolExpresiones.gif)
+
+The idea of this tree is to solve mathematical expressions like the showed before. The expression would be (a+b)*(c-d). It is important to know that an expression tree can not be created using this equation's form, also known as infix form. To create the tree there are implement two other forms prefix and postfix. +ab-cd and ab+cd-* would be respectively the equation's forms that are needed. However, in a normal calculator application users do not know how to write those equations. For that reason, user will input an infix equation that will be transformed into prefix and postfix and with those new forms, the tree will be created.
