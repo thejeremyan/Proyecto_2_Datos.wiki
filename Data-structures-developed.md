@@ -1,0 +1,2 @@
+The main data structure used in this project was the binary expression tree. This structure looks like it is shown next:
+![Binary Expression Tree]("C:\Users\febel\OneDrive - Estudiantes ITCR\TEC\II Semestre\Datos 1\Arbol de expresion.png")
