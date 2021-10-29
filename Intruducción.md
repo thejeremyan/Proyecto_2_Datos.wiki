@@ -1,0 +1,4 @@
+
+Durante este proyecto se estará realizando la programación de una calculadora, esta deberá poder resolver ecuaciones con más de un operador, con distintos niveles de precedencia, por ejemplo, suma, resta, división y multiplicación. La calculadora deberá de utilizar la estructura de una árbol de expresión binaria para poder transformar la operación de infijo a postfijo para poder dar el resultado. 
+
+Para obtener el la operación que el cliente quiere resolver se tendrá que de utilizar una página web y esta deberá conectarse con un servidor utilizando una conexión de tipo UTF. La respuesta se mandará como una petición al servidor y este le responderá con la resolución de la expresión matemática que solicitó el cliente. También se podrá acceder a un historial de las operaciones previamente hechas con su fecha y hora de cuando fue resuelta, estos datos se encuentran guardados en un documento csv. 
